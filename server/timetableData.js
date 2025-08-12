@@ -1,4 +1,4 @@
-// server/timetableData.js
+// client/src/timetableData.js
 
 const courses = [
   {
@@ -24,7 +24,6 @@ const courses = [
     "name": "Virtual Reality",
     "faculty": "Prof. Anupam Agarwal",
     "schedule": [
-      { "day": "MON", "time": "11:00 AM-01:00 PM", "location": "CC3-5242" },
       { "day": "MON", "time": "02:30 PM-04:30 PM", "location": "5207" },
       { "day": "WED", "time": "09:50 AM-10:50 AM", "location": "5207" }
     ]
@@ -53,8 +52,7 @@ const courses = [
     "faculty": "Dr. Anshu S Anand",
     "schedule": [
       { "day": "TUE", "time": "08:50 AM-10:50 AM", "location": "CC3-5255" },
-      { "day": "THU", "time": "11:00 AM-01:00 PM", "location": "CC3-5242" },
-      { "day": "FRI", "time": "09:50 AM-10:50 AM", "location": "5255" }
+      { "day": "FRI", "time": "09:50 AM-10:50 AM", "location": "CC3-5255" }
     ]
   },
   {
@@ -62,7 +60,6 @@ const courses = [
     "name": "Optimization",
     "faculty": "Prof. Shekhar Verma",
     "schedule": [
-      { "day": "MON", "time": "11:00 AM-01:00 PM", "location": "CC3-5119" },
       { "day": "MON", "time": "02:30 PM-04:30 PM", "location": "4205" },
       { "day": "WED", "time": "09:50 AM-10:50 AM", "location": "4205" }
     ]
@@ -73,7 +70,6 @@ const courses = [
     "faculty": "Dr. Bibhas Goshal",
     "schedule": [
       { "day": "MON", "time": "08:50 AM-10:50 AM", "location": "CC3-5255" },
-      { "day": "MON", "time": "02:30 PM-04:30 PM", "location": "CC3-5404" },
       { "day": "THU", "time": "09:50 AM-10:50 AM", "location": "5107" }
     ]
   },
@@ -91,7 +87,6 @@ const courses = [
     "name": "Cyber Physical System Security",
     "faculty": "Dc S. Venkatesan",
     "schedule": [
-      { "day": "TUE", "time": "08:50 AM-10:50 AM", "location": "CC3-5404" },
       { "day": "MON", "time": "02:30 PM-04:30 PM", "location": "CC2-4105" },
       { "day": "WED", "time": "09:50 AM-10:50 AM", "location": "CC2-4105" }
     ]
@@ -119,8 +114,8 @@ const courses = [
     "name": "Fractal Geometry",
     "faculty": "Dr. Saurabh Verma",
     "schedule": [
-        { "day": "MON", "time": "11:00 AM-01:00 PM", "location": "CC2-4122" },
-        { "day": "THU", "time": "08:50 AM-09:50 AM", "location": "CC2-4122" }
+      { "day": "MON", "time": "11:00 AM-01:00 PM", "location": "CC2-4122" },
+      { "day": "THU", "time": "08:50 AM-09:50 AM", "location": "CC2-4122" }
     ]
   },
   {
@@ -164,7 +159,6 @@ const courses = [
     "name": "Foundations of Robotics",
     "faculty": "Prof. G C Nandi, Dr. Surya Prakash",
     "schedule": [
-      { "day": "MON", "time": "11:00 AM-01:00 PM", "location": "CC1-2205" },
       { "day": "MON", "time": "04:30 PM-06:30 PM", "location": "CC1-2205" },
       { "day": "FRI", "time": "04:30 PM-05:30 PM", "location": "CC1-2205" }
     ]
@@ -175,7 +169,6 @@ const courses = [
     "faculty": "Dr. Gaurav Srivastava",
     "schedule": [
       { "day": "MON", "time": "04:30 PM-06:30 PM", "location": "LT-3113" },
-      { "day": "THU", "time": "11:00 AM-01:00 PM", "location": "CC3-5404" },
       { "day": "FRI", "time": "04:30 PM-05:30 PM", "location": "LT-3113" }
     ]
   },

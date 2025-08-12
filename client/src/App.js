@@ -13,6 +13,7 @@ function App() {
   useEffect(() => {
     if (selectedSubjects.length > 0) {
       axios.post('https://timetable-api-mhdsh.onrender.com/api/timetable', { subjects: selectedSubjects })
+      //axios.post('http://localhost:5000/api/timetable', { subjects: selectedSubjects })
         .then(response => {
           setTimetable(response.data);
         })

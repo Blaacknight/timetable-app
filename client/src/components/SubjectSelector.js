@@ -8,6 +8,7 @@ const SubjectSelector = ({ selectedSubjects, setSelectedSubjects }) => {
 
   useEffect(() => {
     axios.get('https://timetable-api-mhdsh.onrender.com/api/subjects')
+    //axios.get('http://localhost:5000/api/subjects')
       .then(response => {
         setSubjects(response.data);
       })
